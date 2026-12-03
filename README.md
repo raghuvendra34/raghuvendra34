@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Raghuvendra Kumar — AI/ML Engineer & Data Scientist" width="100%"/>
+<img src="assets/banner.svg" alt="Raghuvendra Kumar" width="100%"/>
 
-<a href="https://raghuvendra34.github.io"><img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=22&duration=2800&pause=900&color=55FF55&center=true&vCenter=true&width=760&lines=%3E+I+build+ML+%26+GenAI+systems+that+ship;%3E+RAG+%C2%B7+LangGraph+agents+%C2%B7+FastAPI+microservices;%3E+ACID+ledgers+%C2%B7+idempotent+APIs+%C2%B7+honest+ML;%3E+Final-year+B.Tech+AI%26ML+%40+VIT+Bhopal;%3E+Open+to+full-time+AI%2FML+%C2%B7+Data+Science+%C2%B7+SDE+roles" alt="typing intro"/></a>
+<a href="https://raghuvendra34.github.io"><img src="https://readme-typing-svg.demolab.com?font=Courier+New&weight=700&size=22&duration=2800&pause=900&color=55FF55&center=true&vCenter=true&width=760&lines=%3E+I+build+things+that+ship;%3E+Backend+%C2%B7+AI+%C2%B7+Data+%C2%B7+Problem+Solving;%3E+Final-year+B.Tech+AI%26ML+%40+VIT+Bhopal;%3E+Open+to+full-time+roles+%C2%B7+remote+or+relocation" alt="typing intro"/></a>
 
 <br/>
 
@@ -23,13 +23,13 @@
 
 ```text
 $ whoami
-raghuvendra_kumar :: AI/ML + backend engineer :: B.Tech AI & ML '27 :: VIT Bhopal (CGPA 7.53)
+raghuvendra_kumar :: engineer & builder :: B.Tech AI & ML '27 :: VIT Bhopal (CGPA 7.53)
 
 $ cat /etc/mission
 take AI from idea -> live, deployed application. honest evaluation, fault-tolerant backends, no demo-ware.
 
 $ status --now
-● available for full-time roles   (AI/ML · Data Science · SDE | Bhopal · remote · relocation)
+● available for full-time roles   (Bhopal · remote · relocation)
 ```
 
 Final-year **AI & ML** student who builds **end-to-end systems**: data pipelines, model training, **RAG**, **multi-agent workflows (LangGraph)**, and **fault-tolerant backends** (FastAPI, PostgreSQL, Redis). I audit my own models: I found and fixed a SMOTE data-leakage bug in my churn model and re-ran the whole pipeline honestly.
@@ -119,7 +119,7 @@ Final-year **AI & ML** student who builds **end-to-end systems**: data pipelines
 
 <div align="center">
 
-**Final-year B.Tech (AI & ML), VIT Bhopal · open to full-time AI/ML Engineer, Data Scientist & SDE roles**
+**Final-year B.Tech (AI & ML), VIT Bhopal · open to full-time roles**
 
 📧 [raghuvendrakumar34@gmail.com](mailto:raghuvendrakumar34@gmail.com) · 💼 [LinkedIn](https://www.linkedin.com/in/raghuvendra-kumar-76919128a/) · 🌐 [Portfolio](https://raghuvendra34.github.io) · 📍 Bhopal, India
 
