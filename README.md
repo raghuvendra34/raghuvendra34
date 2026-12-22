@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Raghuvendra Kumar — AI Systems &amp; Backend Engineer" width="100%"/>
+<img src="assets/banner.svg" alt="Raghuvendra Kumar — Engineer &amp; Builder" width="100%"/>
 
 <br/><br/>
 
@@ -19,18 +19,14 @@
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
-## 🎯 For Recruiters &amp; Hiring Managers · `6-Second Role-Fit Guide`
-
-> Skip scrolling through repos—jump straight to the proof that matches your open role.
-
-| Hiring For | Why Shortlist | Jump Straight To |
+| Area | Highlights | Proof |
 |---|---|---|
-| 🤖 **AI / GenAI Engineer** | Merged PR in **FastMCP** (`#7547`) + open PRs in **LlamaIndex**, **llama-agents**, **Instructor**; production **LangGraph** &amp; dual-transport **MCP** | [FastMCP #7547](https://github.com/PrefectHQ/fastmcp/pull/7547) · [KapturePulse](https://github.com/raghuvendra34/KapturePulse) · [OncoGuide AI (Live)](https://oncoguide-ai-fuwyaukyjwcpogxtdzeb6t.streamlit.app) · [Nexora](https://github.com/raghuvendra34/Nexora-Study-Monitor) |
-| ⚙️ **Backend / SDE** | Double-entry ACID ledger, **2-layer idempotency**, Redis Streams + DLQ, **11 pytest concurrency tests**, TDD REST APIs | [SentinelPay (Live)](https://sentinelpay-eosin.vercel.app) · [Evently TDD (Live)](https://event-ticket-booking-tdd.vercel.app) · [FinPrint](https://github.com/raghuvendra34/Finprint) |
-| 📊 **Data / ML Engineer** | Audits own models for leakage (**0.47 → 0.58 recall**), **Credit Risk** scorecard (SHAP + PSI drift), **68 SQL queries** on 100K+ orders | [Churn Pipeline (Live)](https://customer-churn-prediction-2ydsrssrvaql6dqkexoj98.streamlit.app) · [Credit Risk](https://github.com/raghuvendra34/Credit-Risk-Intelligence-System) · [Olist SQL](https://github.com/raghuvendra34/Olist-ecommerce-analytics) |
+| 🤖 **AI / GenAI &amp; Agents** | Merged PR in **FastMCP** (`#7547`) + open PRs in **LlamaIndex**, **llama-agents**, **Instructor**; production **LangGraph** &amp; dual-transport **MCP** | [FastMCP #7547](https://github.com/PrefectHQ/fastmcp/pull/7547) · [KapturePulse](https://github.com/raghuvendra34/KapturePulse) · [OncoGuide AI (Live)](https://oncoguide-ai-fuwyaukyjwcpogxtdzeb6t.streamlit.app) · [Nexora](https://github.com/raghuvendra34/Nexora-Study-Monitor) |
+| ⚙️ **Backend &amp; Full-Stack** | Double-entry ACID ledger, **2-layer idempotency**, Redis Streams + DLQ, **11 pytest concurrency tests**, TDD REST APIs | [SentinelPay (Live)](https://sentinelpay-eosin.vercel.app) · [Evently TDD (Live)](https://event-ticket-booking-tdd.vercel.app) · [FinPrint](https://github.com/raghuvendra34/Finprint) |
+| 📊 **Data &amp; ML Systems** | Audits own models for leakage (**0.47 → 0.58 recall**), **Credit Risk** scorecard (SHAP + PSI drift), **68 SQL queries** on 100K+ orders | [Churn Pipeline (Live)](https://customer-churn-prediction-2ydsrssrvaql6dqkexoj98.streamlit.app) · [Credit Risk](https://github.com/raghuvendra34/Credit-Risk-Intelligence-System) · [Olist SQL](https://github.com/raghuvendra34/Olist-ecommerce-analytics) |
 
 <details>
-<summary><b>💬 Quick Interview Guide — 3 Engineering Decisions Worth Asking Me About</b></summary>
+<summary><b>💬 Engineering Decisions Worth Asking Me About</b></summary>
 
 <br/>
 
