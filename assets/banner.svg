@@ -40,8 +40,8 @@
   <!-- Main identity -->
   <g transform="translate(140, 86)">
     <text x="0" y="0" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="38" font-weight="700" fill="#f0f6fc" letter-spacing="-0.6">Raghuvendra Kumar</text>
-    <text x="0" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#9da7b3">AI Systems &amp; Backend Engineer  ·  B.Tech AI &amp; ML '27  ·  VIT Bhopal</text>
-    <text x="0" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#7d8590">Fault-tolerant backends · Guardrailed LLM agents · Honest ML evaluation</text>
+    <text x="0" y="31" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="17" font-weight="500" fill="#9da7b3">Engineer &amp; Builder  ·  B.Tech AI &amp; ML '27  ·  VIT Bhopal</text>
+    <text x="0" y="57" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="13.5" fill="#7d8590">End-to-end systems · Guardrailed LLM agents · Honest ML evaluation</text>
   </g>
 
   <!-- Bottom highlight pills -->
@@ -74,8 +74,8 @@
     <line x1="18" y1="48" x2="294" y2="48" stroke="#30363d" stroke-width="1"/>
 
     <!-- Key/Value rows -->
-    <text x="20" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#7d8590">TARGET</text>
-    <text x="96" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3">AI / Backend / ML Eng</text>
+    <text x="20" y="74" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#7d8590">STACK</text>
+    <text x="96" y="74" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3">Python · Java · TS · SQL</text>
 
     <text x="20" y="102" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" fill="#7d8590">MODE</text>
     <text x="96" y="102" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="13" font-weight="600" fill="#e6edf3">Remote · Relocation</text>
