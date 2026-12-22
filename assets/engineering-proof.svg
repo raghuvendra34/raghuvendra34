@@ -1,0 +1,50 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 158" width="1200" height="158" role="img" aria-label="Verified Engineering Proof Summary">
+  <defs>
+    <linearGradient id="stripBg" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#11161f"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="2" y="2" width="1196" height="154" rx="14" fill="url(#stripBg)" stroke="#30363d" stroke-width="1.2"/>
+
+  <!-- Card 1: OSS -->
+  <g transform="translate(20, 20)">
+    <rect x="0" y="0" width="276" height="118" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect x="8" y="0.5" width="260" height="2.5" rx="1.25" fill="#3fb950"/>
+    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#3fb950" letter-spacing="0.9">OPEN SOURCE · MERGED</text>
+    <text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f0f6fc">FastMCP #7547</text>
+    <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9da7b3">Merged bug fix + 3 open PRs</text>
+    <text x="20" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9da7b3">(LlamaIndex, Agents, Instructor)</text>
+  </g>
+
+  <!-- Card 2: Concurrency -->
+  <g transform="translate(314, 20)">
+    <rect x="0" y="0" width="276" height="118" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect x="8" y="0.5" width="260" height="2.5" rx="1.25" fill="#58a6ff"/>
+    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#58a6ff" letter-spacing="0.9">BACKEND RELIABILITY</text>
+    <text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f0f6fc">11 / 11 Tests</text>
+    <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9da7b3">Proving 5-way concurrent double-</text>
+    <text x="20" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9da7b3">spend safety (ACID + FOR UPDATE)</text>
+  </g>
+
+  <!-- Card 3: Honest ML -->
+  <g transform="translate(608, 20)">
+    <rect x="0" y="0" width="276" height="118" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect x="8" y="0.5" width="260" height="2.5" rx="1.25" fill="#bc8cff"/>
+    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#bc8cff" letter-spacing="0.9">HONEST ML EVALUATION</text>
+    <text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f0f6fc">0.47 → 0.58</text>
+    <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9da7b3">Churn recall after catching &amp; fixing</text>
+    <text x="20" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9da7b3">SMOTE leakage inside CV folds</text>
+  </g>
+
+  <!-- Card 4: Problem Solving & Data -->
+  <g transform="translate(902, 20)">
+    <rect x="0" y="0" width="278" height="118" rx="10" fill="#161b22" stroke="#30363d" stroke-width="1"/>
+    <rect x="8" y="0.5" width="262" height="2.5" rx="1.25" fill="#d29922"/>
+    <text x="20" y="30" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" font-weight="700" fill="#e3b341" letter-spacing="0.9">DSA &amp; ANALYTICAL SQL</text>
+    <text x="20" y="64" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="28" font-weight="700" fill="#f0f6fc">373+ Solved</text>
+    <text x="20" y="88" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9da7b3">200-day LeetCode streak · plus</text>
+    <text x="20" y="105" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#9da7b3">68 SQL queries over 100K+ orders</text>
+  </g>
+</svg>

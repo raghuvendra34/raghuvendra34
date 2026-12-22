@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 392" width="1200" height="392" role="img" aria-label="Featured Engineering Systems Showcase">
+  <defs>
+    <linearGradient id="panelBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0d1117"/>
+      <stop offset="100%" stop-color="#0f141c"/>
+    </linearGradient>
+  </defs>
+
+  <!-- Outer container -->
+  <rect x="2" y="2" width="1196" height="388" rx="16" fill="url(#panelBg)" stroke="#30363d" stroke-width="1.4"/>
+
+  <!-- Section header bar -->
+  <text x="28" y="34" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="12" font-weight="700" fill="#7d8590" letter-spacing="1.2">FLAGSHIP SYSTEMS &amp; OPEN-SOURCE ARCHITECTURE</text>
+  <text x="1172" y="34" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#6e7681">6 highlighted · see full index below ↓</text>
+  <line x1="28" y1="48" x2="1172" y2="48" stroke="#21262d" stroke-width="1"/>
+
+  <!-- ROW 1 -->
+  <!-- Card 1: FastMCP OSS -->
+  <g transform="translate(26, 66)">
+    <rect x="0" y="0" width="370" height="142" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.1"/>
+    <rect x="10" y="0.5" width="350" height="2.5" rx="1.25" fill="#3fb950"/>
+    <!-- Icon box: git merge branch -->
+    <rect x="18" y="18" width="38" height="38" rx="9" fill="#12261e" stroke="#3fb950" stroke-width="1" stroke-opacity="0.5"/>
+    <circle cx="31" cy="29" r="3" fill="none" stroke="#3fb950" stroke-width="1.8"/>
+    <circle cx="31" cy="45" r="3" fill="none" stroke="#3fb950" stroke-width="1.8"/>
+    <circle cx="44" cy="45" r="3" fill="none" stroke="#3fb950" stroke-width="1.8"/>
+    <path d="M31 32 L31 42 M31 32 C37 32 44 35 44 42" fill="none" stroke="#3fb950" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Badge -->
+    <rect x="260" y="21" width="92" height="22" rx="11" fill="#12261e" stroke="#3fb950" stroke-width="0.9" stroke-opacity="0.65"/>
+    <text x="306" y="36" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#7ee787">PR #7547</text>
+
+    <text x="68" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">FastMCP (OSS)</text>
+    <text x="68" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#7d8590">01 · Merged Bug Fix</text>
+
+    <text x="18" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">Fixed oneOf union rendering in</text>
+    <text x="18" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">format_tool_signature (closes #7528).</text>
+
+    <line x1="18" y1="112" x2="352" y2="112" stroke="#21262d" stroke-width="1"/>
+    <text x="18" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#7ee787">Python · MCP · Pytest · Code Review</text>
+  </g>
+
+  <!-- Card 2: SentinelPay -->
+  <g transform="translate(415, 66)">
+    <rect x="0" y="0" width="370" height="142" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.1"/>
+    <rect x="10" y="0.5" width="350" height="2.5" rx="1.25" fill="#58a6ff"/>
+    <!-- Icon box: shield ledger -->
+    <rect x="18" y="18" width="38" height="38" rx="9" fill="#13233a" stroke="#58a6ff" stroke-width="1" stroke-opacity="0.5"/>
+    <path d="M37 26 L46 30 L46 37 C46 43 41.5 46.5 37 48 C32.5 46.5 28 43 28 37 L28 30 Z" fill="none" stroke="#58a6ff" stroke-width="1.8" stroke-linejoin="round"/>
+    <path d="M33.5 37 L36 39.5 L41 34" fill="none" stroke="#58a6ff" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Badge -->
+    <rect x="266" y="21" width="86" height="22" rx="11" fill="#13233a" stroke="#58a6ff" stroke-width="0.9" stroke-opacity="0.65"/>
+    <text x="309" y="36" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#79c0ff">ACID + 11T</text>
+
+    <text x="68" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">SentinelPay</text>
+    <text x="68" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#7d8590">02 · Payments Platform</text>
+
+    <text x="18" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">4-service ledger with 2-layer idempotency,</text>
+    <text x="18" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">Redis Streams DLQ &amp; LangGraph disputes.</text>
+
+    <line x1="18" y1="112" x2="352" y2="112" stroke="#21262d" stroke-width="1"/>
+    <text x="18" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#79c0ff">FastAPI · PG16 · Redis · LangGraph</text>
+  </g>
+
+  <!-- Card 3: KapturePulse AI -->
+  <g transform="translate(804, 66)">
+    <rect x="0" y="0" width="370" height="142" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.1"/>
+    <rect x="10" y="0.5" width="350" height="2.5" rx="1.25" fill="#d29922"/>
+    <!-- Icon box: pulse wave -->
+    <rect x="18" y="18" width="38" height="38" rx="9" fill="#2b2111" stroke="#d29922" stroke-width="1" stroke-opacity="0.5"/>
+    <polyline points="25,38 30,38 33,29 38,45 41,35 44,38 49,38" fill="none" stroke="#e3b341" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Badge -->
+    <rect x="256" y="21" width="96" height="22" rx="11" fill="#2b2111" stroke="#d29922" stroke-width="0.9" stroke-opacity="0.65"/>
+    <text x="304" y="36" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#e3b341">GUARDRAILED</text>
+
+    <text x="68" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">KapturePulse AI</text>
+    <text x="68" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#7d8590">03 · Ops RAG Console</text>
+
+    <text x="18" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">FAISS retrieval with deterministic financial</text>
+    <text x="18" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">guardrails, 504 backoff &amp; SLA telemetry.</text>
+
+    <line x1="18" y1="112" x2="352" y2="112" stroke="#21262d" stroke-width="1"/>
+    <text x="18" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#e3b341">FAISS · LangGraph · FastAPI · Gemini</text>
+  </g>
+
+  <!-- ROW 2 -->
+  <!-- Card 4: OncoGuide AI -->
+  <g transform="translate(26, 224)">
+    <rect x="0" y="0" width="370" height="142" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.1"/>
+    <rect x="10" y="0.5" width="350" height="2.5" rx="1.25" fill="#f778ba"/>
+    <!-- Icon box: doc + cross -->
+    <rect x="18" y="18" width="38" height="38" rx="9" fill="#2d1725" stroke="#f778ba" stroke-width="1" stroke-opacity="0.5"/>
+    <rect x="29" y="26" width="16" height="21" rx="2.5" fill="none" stroke="#f778ba" stroke-width="1.7"/>
+    <line x1="37" y1="32" x2="37" y2="41" stroke="#f778ba" stroke-width="1.8" stroke-linecap="round"/>
+    <line x1="32.5" y1="36.5" x2="41.5" y2="36.5" stroke="#f778ba" stroke-width="1.8" stroke-linecap="round"/>
+
+    <!-- Badge -->
+    <rect x="272" y="21" width="80" height="22" rx="11" fill="#2d1725" stroke="#f778ba" stroke-width="0.9" stroke-opacity="0.65"/>
+    <text x="312" y="36" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#ff9bce">LIVE APP</text>
+
+    <text x="68" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">OncoGuide AI</text>
+    <text x="68" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#7d8590">04 · Clinical RAG</text>
+
+    <text x="18" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">Multi-schema RAG across 6 report formats</text>
+    <text x="18" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">with EasyOCR fallback &amp; patient timelines.</text>
+
+    <line x1="18" y1="112" x2="352" y2="112" stroke="#21262d" stroke-width="1"/>
+    <text x="18" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#ff9bce">LangChain · Gemini · FAISS · EasyOCR</text>
+  </g>
+
+  <!-- Card 5: Nexora (MCP) -->
+  <g transform="translate(415, 224)">
+    <rect x="0" y="0" width="370" height="142" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.1"/>
+    <rect x="10" y="0.5" width="350" height="2.5" rx="1.25" fill="#39c5cf"/>
+    <!-- Icon box: dual-node MCP bridge -->
+    <rect x="18" y="18" width="38" height="38" rx="9" fill="#0f282c" stroke="#39c5cf" stroke-width="1" stroke-opacity="0.5"/>
+    <circle cx="29" cy="37" r="3.5" fill="none" stroke="#39c5cf" stroke-width="1.8"/>
+    <circle cx="45" cy="30" r="3" fill="none" stroke="#39c5cf" stroke-width="1.8"/>
+    <circle cx="45" cy="44" r="3" fill="none" stroke="#39c5cf" stroke-width="1.8"/>
+    <line x1="32.5" y1="35.5" x2="42" y2="31" stroke="#39c5cf" stroke-width="1.6"/>
+    <line x1="32.5" y1="38.5" x2="42" y2="43" stroke="#39c5cf" stroke-width="1.6"/>
+
+    <!-- Badge -->
+    <rect x="260" y="21" width="92" height="22" rx="11" fill="#0f282c" stroke="#39c5cf" stroke-width="0.9" stroke-opacity="0.65"/>
+    <text x="306" y="36" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#56d4dd">MCP ROUTER</text>
+
+    <text x="68" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">Nexora</text>
+    <text x="68" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#7d8590">05 · Dual-MCP Agent</text>
+
+    <text x="18" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">Routes intents over remote HTTP MCP and</text>
+    <text x="18" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">local stdio SQLite MCP (privacy by design).</text>
+
+    <line x1="18" y1="112" x2="352" y2="112" stroke="#21262d" stroke-width="1"/>
+    <text x="18" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#56d4dd">LangGraph · MCP · Gemini · SQLite</text>
+  </g>
+
+  <!-- Card 6: Churn ML Audit -->
+  <g transform="translate(804, 224)">
+    <rect x="0" y="0" width="370" height="142" rx="12" fill="#161b22" stroke="#30363d" stroke-width="1.1"/>
+    <rect x="10" y="0.5" width="350" height="2.5" rx="1.25" fill="#bc8cff"/>
+    <!-- Icon box: trend chart -->
+    <rect x="18" y="18" width="38" height="38" rx="9" fill="#211830" stroke="#bc8cff" stroke-width="1" stroke-opacity="0.5"/>
+    <polyline points="26,44 33,37 38,40 48,29" fill="none" stroke="#bc8cff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+    <polyline points="43,29 48,29 48,34" fill="none" stroke="#bc8cff" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round"/>
+
+    <!-- Badge -->
+    <rect x="256" y="21" width="96" height="22" rx="11" fill="#211830" stroke="#bc8cff" stroke-width="0.9" stroke-opacity="0.65"/>
+    <text x="304" y="36" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="9.5" font-weight="700" fill="#d2a8ff">0.47 → 0.58</text>
+
+    <text x="68" y="35" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="16" font-weight="700" fill="#f0f6fc">Churn ML Pipeline</text>
+    <text x="68" y="51" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.5" fill="#7d8590">06 · Honest Evaluation</text>
+
+    <text x="18" y="80" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">Audited XGBoost on 7,043 rows; isolated</text>
+    <text x="18" y="98" font-family="-apple-system, BlinkMacSystemFont, 'Segoe UI', Helvetica, Arial, sans-serif" font-size="12.5" fill="#c9d1d9">SMOTE inside CV folds to kill data leakage.</text>
+
+    <line x1="18" y1="112" x2="352" y2="112" stroke="#21262d" stroke-width="1"/>
+    <text x="18" y="130" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="10.8" fill="#d2a8ff">XGBoost · scikit-learn · SMOTE · CV</text>
+  </g>
+</svg>
